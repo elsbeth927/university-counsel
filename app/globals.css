@@ -318,7 +318,7 @@ main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .
   --admin-serif:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
   color:var(--ink); background:#f8f2e6;
 }
-.admin-page { background-image:linear-gradient(120deg,#f8f2e6d1,#fffcf3e8),url("/academic-backgrounds.webp");background-size:cover,200% 300%;background-position:center,0% 0%; }
+.admin-page { background-image:linear-gradient(120deg,#f8f2e6d1,#fffcf3e8),url("/redbridge-admin-campus.webp");background-size:cover,cover;background-position:center,55% center; }
 .admin-login { background:#fffdfa; border:1px solid #c8ac78; border-top:4px solid #781f36; border-radius:10px; box-shadow:0 22px 70px #46112620; }
 .admin-brand img { width:min(100%,360px); height:auto; border-radius:0; }
 .admin-brand>span {color:#781f36}
@@ -329,7 +329,7 @@ main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .
 .admin-login button:hover {background:#5b1630}
 .profiles-admin {background:radial-gradient(ellipse at top right,#fffdf5 0%,#f4eadb 75%);}
 .profiles-sidebar {background:linear-gradient(150deg,#5b2236 0%,#461126 48%,#2e0e1b 100%);border-right:1px solid #ad8852;box-shadow:6px 0 28px #46112619;overflow:hidden;isolation:isolate}
-.profiles-sidebar::before {content:"";position:absolute;inset:0 0 auto;height:265px;z-index:-1;pointer-events:none;background-image:linear-gradient(to bottom,#290c1b90,#461126ee),url("/academic-backgrounds.webp");background-size:100% 100%,200% 300%;background-position:center,0% 0%;opacity:.85;mask-image:linear-gradient(#000 65%,transparent);}
+.profiles-sidebar::before {content:"";position:absolute;inset:0 0 auto;height:265px;z-index:-1;pointer-events:none;background-image:linear-gradient(to bottom,#290c1b90,#461126ee),url("/redbridge-admin-campus.webp");background-size:100% 100%,cover;background-position:center,55% center;opacity:.85;mask-image:linear-gradient(#000 65%,transparent);}
 .profiles-logo img {background:#fffdfa;border:1px solid #d6b77c;border-radius:6px;box-shadow:0 5px 18px #290c1b40;padding:8px}
 .profiles-logo>span,.profiles-count {color:#e3c181}
 .profiles-controls button {background:#e3c181;color:#461126;border-radius:5px;min-width:40px}
@@ -372,7 +372,7 @@ main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .
 .profiles-logo.workspace-home-button:hover img {border-color:#f1d6a2;box-shadow:0 0 0 2px #e3c1817a,0 6px 18px #290c1b40}
 .profiles-logo.workspace-home-button:focus-visible {outline-offset:2px}
 .workspace-home {max-width:1060px;margin:0 auto}
-.workspace-home .workspace-hero {display:block;padding:44px 48px}
+.workspace-home .workspace-hero {display:block;padding:44px 48px;background-image:linear-gradient(110deg,#461126f5,#5b2236d9),url("/redbridge-admin-campus.webp");background-size:100% 100%,cover;background-position:center,55% 43%}
 .workspace-home .workspace-hero h1 {font-size:clamp(30px,3.6vw,44px);margin:8px 0 12px}
 .workspace-home .workspace-intro {max-width:730px;font-size:15px;line-height:1.7;color:#fff3e8;margin:20px 0 0}
 .workspace-home .workspace-section {margin:0;padding:30px 36px;border:0;border-top:1px solid #e3d1b4;border-radius:0;box-shadow:none;background:#fffdfa}
