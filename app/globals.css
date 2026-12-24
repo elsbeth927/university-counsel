@@ -218,7 +218,7 @@ main:has(> .shell) .confirm { background-color: #352834; color: #fff; border-col
   main:has(> .shell) aside::before {
     content: ""; position: absolute; z-index: -1; pointer-events: none;
     top: -12px; left: -8px; width: calc(100% + 16px); height: 230px;
-    background: url("/academic-backgrounds.webp") var(--atlas-position) / 200% 300% no-repeat;
+    background: url("/redbridge-admin-campus.webp") 55% center / cover no-repeat;
     opacity: .075;
     -webkit-mask-image: linear-gradient(to bottom, transparent, #000 16%, #000 58%, transparent 98%);
     mask-image: linear-gradient(to bottom, transparent, #000 16%, #000 58%, transparent 98%);
@@ -295,9 +295,9 @@ main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .
   main:has(> .shell) aside::before {
     inset: 0 0 auto 0;
     width: 100%; height: 285px;
-    background-image: linear-gradient(to bottom, #290c1b80 0%, #3a1125a0 55%, #461126 100%), url("/academic-backgrounds.webp");
-    background-size: 100% 100%, 200% 300%;
-    background-position: center, var(--atlas-position);
+    background-image: linear-gradient(to bottom, #290c1b80 0%, #3a1125a0 55%, #461126 100%), url("/redbridge-admin-campus.webp");
+    background-size: 100% 100%, cover;
+    background-position: center, 55% center;
     background-repeat: no-repeat;
     opacity: .76;
     -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 73%, transparent 100%);
