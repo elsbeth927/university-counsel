@@ -24,7 +24,7 @@ const formatRating=(value:Value,metric:string)=>{if(value==null||(typeof value==
 function academicRatingRows(data:Record<string,Value>){return academicSubjects.map((subject,i)=>({subject,ratings:ratingColumns.map(({key})=>formatRating(data[`s${i}${key}`],key))}));}
 // Empty drafts need only a simple confirmation; all other profiles require typed confirmation.
 const blank=(v:Value)=>v==null||(typeof v==="string"&&!v.trim())||(Array.isArray(v)&&v.length===0);
-function isEmptyDraft(row:Submission){const d=row.form_data;return row.status==="draft"&&blank(row.student_name)&&blank(row.grade)&&(blank(row.academic_year)||row.academic_year==="2026–2027")&&(d==null||(typeof d==="object"&&!Array.isArray(d)&&Object.entries(d).every(([k,v])=>blank(v)||(k==="academic_year"&&v==="2026–2027")||(k==="counselor"&&v==="Elsbeth (Bess)"))))}
+function isEmptyDraft(row:Submission){const d=row.form_data;return row.status==="draft"&&blank(row.student_name)&&blank(row.grade)&&(blank(row.academic_year)||row.academic_year==="2026–2027")&&(d==null||(typeof d==="object"&&!Array.isArray(d)&&Object.entries(d).every(([k,v])=>blank(v)||(k==="academic_year"&&v==="2026–2027")||(k==="counselor"&&(v==="Elsbeth (Bess)"||v==="Ms. Elsbeth (Beth)")))))}
 
 
 
