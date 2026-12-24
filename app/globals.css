@@ -310,3 +310,56 @@ main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .
   main:has(> .shell) aside nav button { padding-left: 8px; }
   main:has(> .shell) aside nav button > b { flex-shrink: 0; }
 }
+
+/* Academic Luxury — administrator sign-in and protected student dashboard. */
+.admin-page, .profiles-admin {
+  --green:#781f36; --gold:#9b7136; --ink:#2f2529; --muted:#76656a;
+  --mint:#f6e8cd; --line:#d9c5a9;
+  --admin-serif:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+  color:var(--ink); background:#f8f2e6;
+}
+.admin-page { background-image:linear-gradient(120deg,#f8f2e6d1,#fffcf3e8),url("/academic-backgrounds.webp");background-size:cover,200% 300%;background-position:center,0% 0%; }
+.admin-login { background:#fffdfa; border:1px solid #c8ac78; border-top:4px solid #781f36; border-radius:10px; box-shadow:0 22px 70px #46112620; }
+.admin-brand img { width:min(100%,360px); height:auto; border-radius:0; }
+.admin-brand>span {color:#781f36}
+.admin-page h1,.profiles-admin h1,.profiles-admin h2,.profiles-admin h3 {font-family:var(--admin-serif)}
+.admin-page h1 {color:#461126}
+.admin-login input,.profiles-controls input {background:#fffdfa;border:1px solid #d4c3ae}
+.admin-login button {background:#781f36;border:1px solid #62162b;border-radius:5px}
+.admin-login button:hover {background:#5b1630}
+.profiles-admin {background:radial-gradient(ellipse at top right,#fffdf5 0%,#f4eadb 75%);}
+.profiles-sidebar {background:linear-gradient(150deg,#5b2236 0%,#461126 48%,#2e0e1b 100%);border-right:1px solid #ad8852;box-shadow:6px 0 28px #46112619;overflow:hidden;isolation:isolate}
+.profiles-sidebar::before {content:"";position:absolute;inset:0 0 auto;height:265px;z-index:-1;pointer-events:none;background-image:linear-gradient(to bottom,#290c1b90,#461126ee),url("/academic-backgrounds.webp");background-size:100% 100%,200% 300%;background-position:center,0% 0%;opacity:.85;mask-image:linear-gradient(#000 65%,transparent);}
+.profiles-logo img {background:#fffdfa;border:1px solid #d6b77c;border-radius:6px;box-shadow:0 5px 18px #290c1b40;padding:8px}
+.profiles-logo>span,.profiles-count {color:#e3c181}
+.profiles-controls button {background:#e3c181;color:#461126;border-radius:5px;min-width:40px}
+.profile-list>button {color:#fff9ed;border:1px solid transparent}
+.profile-list>button:hover {background:#ffffff12;border-color:#e3c18145}
+.profile-list>button.active {background:#fff6e8;color:#541328;box-shadow:inset 3px 0 #d3a45f}
+.profile-list small {color:#ead7d8}
+.profile-list>button.active small {color:#76545c}
+.mini-avatar {background:#f6e8cd;color:#781f36}
+.logout {border-color:#d3a45f;color:#fff9ed;border-radius:5px}
+.student-profile {border:1px solid #d4b985;border-radius:8px;overflow:hidden;background:#fffdfa;box-shadow:0 12px 45px #46112615}
+.profile-cover {background:linear-gradient(110deg,#461126f5,#5b2236d9),url("/academic-backgrounds.webp");background-size:100% 100%,200% 300%;background-position:center,0% 0%;border-bottom:2px solid #d3a45f}
+.profile-cover .eyebrow,.profile-cover .profile-headline {color:#f1d6a2}
+.profile-cover h1 {color:#fff9ed;overflow-wrap:anywhere}
+.profile-chips span {border-color:#e3c18180}
+.avatar {background:#fff6e8;color:#781f36}
+.profile-contact,.profile-footer,.profile-field,.score-pills span {background:#fcf6ea}
+.profile-section {border-top:1px solid #e3d1b4}
+.profile-section h2,.empty-profile h2 {color:#461126}
+.profile-section h2 i {color:#781f36;background:#f6e8cd;box-shadow:inset 0 0 0 1px #d4b985}
+.profile-field {border-left-color:#c7a56b}
+.profile-field p,.timeline p {font-family:Arial,sans-serif}
+.university-cards>div {border-color:#dcc6a5;background:#fffdf8;border-radius:5px}
+.empty-draft-actions,.admin-notice {max-width:1060px;margin:0 auto 16px;padding:16px 20px;border:1px solid #d4b985;border-radius:7px;background:#fffaf0}
+.empty-draft-actions {display:flex;justify-content:space-between;align-items:center;gap:16px}
+.empty-draft-actions strong {font-family:var(--admin-serif);font-size:19px;color:#461126}
+.empty-draft-actions p {margin:4px 0 0;color:#76656a;font-size:13px;line-height:1.4}
+.empty-draft-actions button {background:#781f36;border:1px solid #61142b;border-radius:5px;color:#fff;padding:11px 17px;font-weight:700;cursor:pointer;white-space:nowrap}
+.empty-draft-actions button:disabled,.profiles-controls button:disabled {opacity:.55;cursor:not-allowed}
+.admin-notice {color:#385637;background:#f2f7eb;border-color:#a6bd9b;font-size:13px}
+.admin-page :focus-visible,.profiles-admin :focus-visible {outline:2px solid #b58b46;outline-offset:3px}
+@media(max-width:900px){.profiles-sidebar {border-right:0;border-bottom:1px solid #ad8852}.profiles-logo img{max-width:290px}.profile-list{min-height:65px}}
+@media(max-width:600px){.admin-login{padding:28px 20px}.admin-page{padding:30px 5vw}.empty-draft-actions{align-items:stretch;flex-direction:column}.empty-draft-actions button{white-space:normal}}
