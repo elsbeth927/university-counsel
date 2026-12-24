@@ -174,3 +174,56 @@ main:has(> .shell) .footer-actions .save { background: #f6e9e9; color: #7f1e32; 
 main:has(> .shell) .footer-actions .save:hover { background: #efd9de; }
 main:has(> .shell) .next:hover:not(:disabled), main:has(> .shell) .resume-controls button:hover:not(:disabled), main:has(> .shell) .application-card button:not(.new-application):hover { background: #76162b; }
 main:has(> .shell) .status { background: #f7ebe5; color: #5e2937; }
+
+/* Academic luxury: a distinct, non-distracting atmosphere for each questionnaire step.
+   Only CSS is used: the five-step form, data handling and API calls are unchanged. */
+body:has(main > .shell) {
+  --page-tint: #f4efe5;
+  --page-accent: #e9d9be;
+  --page-panel: #fcf8f1;
+  --atlas-position: 0% 0%;
+  background-color: var(--page-tint);
+  background-image: radial-gradient(ellipse at 0% 0%, var(--page-accent) 0%, transparent 42%), linear-gradient(140deg, #ffffff55 0%, #ffffff08 65%, #ffffff55 100%);
+  transition: background-color .35s ease;
+}
+body:has(main > .shell nav button:nth-child(1).active) {
+  --page-tint: #f4efe5; --page-accent: #e8dcc7; --page-panel: #fcf8f1; --atlas-position: 0% 0%;
+}
+body:has(main > .shell nav button:nth-child(2).active) {
+  --page-tint: #f5e9e7; --page-accent: #ecd3d2; --page-panel: #fff5f3; --atlas-position: 100% 0%;
+}
+body:has(main > .shell nav button:nth-child(3).active) {
+  --page-tint: #e8eff5; --page-accent: #cddfeb; --page-panel: #f3f8fc; --atlas-position: 0% 50%;
+}
+body:has(main > .shell nav button:nth-child(4).active) {
+  --page-tint: #e7efe7; --page-accent: #d1e2d2; --page-panel: #f3f9f2; --atlas-position: 100% 50%;
+}
+body:has(main > .shell nav button:nth-child(5).active) {
+  --page-tint: #f7eedb; --page-accent: #eddcb6; --page-panel: #fffaed; --atlas-position: 0% 100%;
+}
+main:has(> .shell) { --paper: var(--page-tint); --green: #8f2036; --gold: #855917; }
+main:has(> .shell) header { background: #fffdf9; border-bottom-color: #d7bf91; }
+main:has(> .shell) .resume-panel { background-color: var(--page-panel); border-color: #d9c8bc; border-left-color: #8f2036; transition: background-color .35s ease; }
+main:has(> .shell) nav .active { background-color: #fff9f5bb; color: #8f2036; box-shadow: inset 3px 0 #8f2036; }
+main:has(> .shell) .title { border-bottom-color: #cdbb9d; }
+main:has(> .shell) h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; letter-spacing: -.018em; }
+main:has(> .shell) h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; letter-spacing: 0; }
+main:has(> .shell) .resume-panel strong { font-family: Georgia, "Times New Roman", serif; font-weight: 700; }
+main:has(> .shell) section { background-color: #fff; border-color: #e2d8cc; box-shadow: 0 7px 22px #3c27200c; }
+main:has(> .shell) input, main:has(> .shell) textarea, main:has(> .shell) select { background-color: #fffdfb; border-color: #d4c9bf; }
+main:has(> .shell) input:focus, main:has(> .shell) textarea:focus, main:has(> .shell) select:focus { background-color: #fff; border-color: #8f2036; box-shadow: 0 0 0 3px #8f20361a; }
+main:has(> .shell) .confirm { background-color: #352834; color: #fff; border-color: #352834; }
+@media (min-width: 901px) {
+  main:has(> .shell) aside { isolation: isolate; }
+  main:has(> .shell) aside::before {
+    content: ""; position: absolute; z-index: -1; pointer-events: none;
+    top: -12px; left: -8px; width: calc(100% + 16px); height: 230px;
+    background: url("/academic-backgrounds.webp") var(--atlas-position) / 200% 300% no-repeat;
+    opacity: .075;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 16%, #000 58%, transparent 98%);
+    mask-image: linear-gradient(to bottom, transparent, #000 16%, #000 58%, transparent 98%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .shell), main:has(> .shell) .resume-panel { transition: none; }
+}
