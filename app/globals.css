@@ -218,7 +218,7 @@ main:has(> .shell) .confirm { background-color: #352834; color: #fff; border-col
   main:has(> .shell) aside::before {
     content: ""; position: absolute; z-index: -1; pointer-events: none;
     top: -12px; left: -8px; width: calc(100% + 16px); height: 230px;
-    background: url("/redbridge-admin-campus.webp") 55% center / cover no-repeat;
+    background: url("/academic-backgrounds.webp") var(--atlas-position) / 200% 300% no-repeat;
     opacity: .075;
     -webkit-mask-image: linear-gradient(to bottom, transparent, #000 16%, #000 58%, transparent 98%);
     mask-image: linear-gradient(to bottom, transparent, #000 16%, #000 58%, transparent 98%);
@@ -295,9 +295,9 @@ main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .
   main:has(> .shell) aside::before {
     inset: 0 0 auto 0;
     width: 100%; height: 285px;
-    background-image: linear-gradient(to bottom, #290c1b80 0%, #3a1125a0 55%, #461126 100%), url("/redbridge-admin-campus.webp");
-    background-size: 100% 100%, cover;
-    background-position: center, 55% center;
+    background-image: linear-gradient(to bottom, #290c1b80 0%, #3a1125a0 55%, #461126 100%), url("/academic-backgrounds.webp");
+    background-size: 100% 100%, 200% 300%;
+    background-position: center, var(--atlas-position);
     background-repeat: no-repeat;
     opacity: .76;
     -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 73%, transparent 100%);
@@ -492,3 +492,12 @@ main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .
 @media(max-width:900px){.pathway-landing{padding:28px 3vw 44px}.pathway-landing-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.pathway-journey{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.pathway-landing-grid,.pathway-participants{grid-template-columns:1fr}.pathway-landing{padding:18px 4vw 40px}.pathway-landing-hero-content{padding:30px 25px}.pathway-landing-hero h1{font-size:clamp(32px,8vw,45px)}.pathway-landing-hero-content>p:not(.pathway-kicker){font-size:14px}.pathway-landing-facts{gap:12px;margin-top:24px;padding-top:18px}.pathway-journey{grid-template-columns:repeat(2,minmax(0,1fr))}.pathway-welcome header{height:75px}.pathway-home-link{font-size:10px;padding:6px}.pathway-form header .header-tools>p{display:none}}
 @media(max-width:370px){.pathway-journey{grid-template-columns:1fr}.pathway-form .pathway-home-link{display:none}.pathway-welcome header .header-tools{gap:4px}}
+
+/* Keep the Redbridge facade only on the first questionnaire section. */
+@media (min-width: 901px) {
+  main:has(> .shell nav button:nth-child(1).active) aside::before {
+    background-image: linear-gradient(to bottom, #290c1b80 0%, #3a1125a0 55%, #461126 100%), url("/redbridge-admin-campus.webp");
+    background-size: 100% 100%, cover;
+    background-position: center, 55% center;
+  }
+}
