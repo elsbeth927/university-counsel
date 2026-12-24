@@ -363,3 +363,47 @@ main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .
 .admin-page :focus-visible,.profiles-admin :focus-visible {outline:2px solid #b58b46;outline-offset:3px}
 @media(max-width:900px){.profiles-sidebar {border-right:0;border-bottom:1px solid #ad8852}.profiles-logo img{max-width:290px}.profile-list{min-height:65px}}
 @media(max-width:600px){.admin-login{padding:28px 20px}.admin-page{padding:30px 5vw}.empty-draft-actions{align-items:stretch;flex-direction:column}.empty-draft-actions button{white-space:normal}}
+
+/* Counselor Workspace overview: match existing Academic Luxury dashboard. */
+.profiles-logo.workspace-home-button {
+  width:100%;background:transparent;border:0;cursor:pointer;flex-shrink:0;
+  font-family:inherit;text-align:center;
+}
+.profiles-logo.workspace-home-button:hover img {border-color:#f1d6a2;box-shadow:0 0 0 2px #e3c1817a,0 6px 18px #290c1b40}
+.profiles-logo.workspace-home-button:focus-visible {outline-offset:2px}
+.workspace-home {max-width:1060px;margin:0 auto}
+.workspace-home .workspace-hero {display:block;padding:44px 48px}
+.workspace-home .workspace-hero h1 {font-size:clamp(30px,3.6vw,44px);margin:8px 0 12px}
+.workspace-home .workspace-intro {max-width:730px;font-size:15px;line-height:1.7;color:#fff3e8;margin:20px 0 0}
+.workspace-home .workspace-section {margin:0;padding:30px 36px;border:0;border-top:1px solid #e3d1b4;border-radius:0;box-shadow:none;background:#fffdfa}
+.workspace-home h2 {font-size:25px;color:#461126;font-weight:600;margin:0 0 16px}
+.workspace-home .workspace-section-heading {display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.workspace-home .workspace-section-heading h2 {margin-bottom:4px}
+.workspace-home .workspace-subtext {font-size:12px;color:#76656a;line-height:1.5;margin:4px 0 0}
+.workspace-home .workspace-refresh {border:1px solid #d4b985;background:#fff6e8;border-radius:5px;color:#781f36;font-size:12px;font-weight:700;padding:10px 14px;cursor:pointer}
+.workspace-home .workspace-refresh:hover {background:#f6e8cd}
+.workspace-home .workspace-refresh:disabled {opacity:.55;cursor:wait}
+.workspace-home .workspace-metrics {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.workspace-home .workspace-metric {background:#fcf6ea;border:1px solid #e3d1b4;border-top:3px solid #c7a56b;border-radius:6px;padding:16px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.workspace-home .workspace-metric:first-child {background:#461126;color:#fff9ed;border-color:#461126;border-top-color:#e3c181}
+.workspace-home .workspace-metric>span {font-weight:700;font-size:12px;line-height:1.4}
+.workspace-home .workspace-metric>strong {font-family:var(--admin-serif);font-size:clamp(30px,3vw,40px);font-weight:600;color:#461126;font-variant-numeric:tabular-nums;line-height:1.15}
+.workspace-home .workspace-metric:first-child>strong {color:#fff9ed}
+.workspace-home .workspace-metric>small {color:#76656a;line-height:1.4;font-size:11px}
+.workspace-home .workspace-metric:first-child>small {color:#f1d6a2}
+.workspace-home .workspace-progress {margin-top:22px}
+.workspace-home .workspace-progress>div:first-child {display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#461126;margin:0 0 10px}
+.workspace-home .workspace-progress-track,.workspace-home .workspace-grade-track {background:#efe3d1;height:10px;overflow:hidden;border-radius:999px}
+.workspace-home .workspace-progress-track>span,.workspace-home .workspace-grade-track>span {height:100%;display:block;background:#781f36;border-radius:999px}
+.workspace-home .workspace-progress .workspace-subtext {margin-top:9px}
+.workspace-home .workspace-grades {display:grid;gap:12px}
+.workspace-home .workspace-grade {display:grid;grid-template-columns:minmax(112px,155px) minmax(0,1fr) 45px;align-items:center;gap:15px;font-size:13px}
+.workspace-home .workspace-grade>strong {text-align:right;color:#461126;font-variant-numeric:tabular-nums}
+.workspace-home .workspace-grade-track {height:8px}
+.workspace-home .workspace-guidance-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.workspace-home .workspace-guidance-grid>div {border-left:2px solid #c7a56b;padding:3px 0 3px 13px}
+.workspace-home .workspace-guidance-grid h3 {color:#461126;font-size:17px;margin:0 0 8px}
+.workspace-home .workspace-guidance-grid p {font-size:13px;color:#58484d;line-height:1.55;margin:0}
+.workspace-home .workspace-form-link {display:inline-block;color:#781f36;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px;margin-top:22px}
+@media(max-width:1150px){.workspace-home .workspace-metrics {grid-template-columns:repeat(2,minmax(0,1fr))}.workspace-home .workspace-guidance-grid {grid-template-columns:1fr}}
+@media(max-width:600px){.workspace-home .workspace-hero {padding:28px 20px}.workspace-home .workspace-section {padding:24px 18px}.workspace-home .workspace-metrics {gap:8px}.workspace-home .workspace-metric {padding:12px 10px}.workspace-home .workspace-grade {grid-template-columns:minmax(86px,110px) minmax(0,1fr) 30px;gap:8px}.workspace-home .workspace-intro {font-size:14px}}
