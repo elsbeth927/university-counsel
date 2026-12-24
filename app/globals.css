@@ -103,3 +103,74 @@ footer{position:sticky;bottom:0;background:var(--paper);z-index:3;gap:8px}.foote
 header .school-logo-link{flex:0 1 220px;min-width:0;margin-right:12px}
 header .school-logo{display:block;width:100%;height:auto;max-height:70px;object-fit:contain;object-position:left center}
 header .header-tools{flex-shrink:0}
+
+/* Redbridge questionnaire visual theme — existing structure and controls are unchanged. */
+body:has(main > .shell) {
+  background: #f7f4f0;
+  background-image: radial-gradient(ellipse at 0% 0%, #f1e4dd 0, transparent 42%), linear-gradient(140deg, #faf8f5 0%, #f7f3ef 56%, #f1eae5 100%);
+  background-attachment: fixed;
+}
+main:has(> .shell) {
+  --ink: #28242b;
+  --green: #941d35;
+  --mint: #f9eaed;
+  --paper: #f8f4f0;
+  --line: #ded5d0;
+  --gold: #8a5d19;
+  --muted: #605963;
+  --form-font: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--ink);
+  font-family: var(--form-font);
+}
+main:has(> .shell) header { background: #fffdfb; border-bottom-color: #e4d9d2; }
+main:has(> .shell) header p { color: #40584d; font-weight: 600; }
+main:has(> .shell) .languages { background: #f4eeeb; border-color: #e0d5cf; }
+main:has(> .shell) button { font-family: var(--form-font); }
+main:has(> .shell) h1 {
+  font-family: var(--form-font);
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -.045em;
+  line-height: 1.15;
+}
+main:has(> .shell) h1 em { color: var(--green); font-weight: 650; font-style: normal; }
+main:has(> .shell) aside > p { font-family: var(--form-font); color: var(--muted); }
+main:has(> .shell) .year, main:has(> .shell) .title p { letter-spacing: .14em; }
+main:has(> .shell) nav button { color: #625b65; }
+main:has(> .shell) nav button > b { border-color: #d6c6c4; background: #fffaf7; color: #79575c; }
+main:has(> .shell) nav button:hover { background: #fcf7f5; color: var(--green); }
+main:has(> .shell) nav .active { color: var(--green); background: #f9e9ec; }
+main:has(> .shell) nav .active > b { background: var(--green); border-color: var(--green); color: white; }
+main:has(> .shell) nav .done > b { background: #e4f1e8; color: #255c41; border-color: #b6d6bf; }
+main:has(> .shell) nav button small { color: #675e68; }
+main:has(> .shell) .bar { background: #e9dbd0; }
+main:has(> .shell) .bar span { background: #b78940; }
+main:has(> .shell) .resume-panel { background: #fff7f4; border-color: #e4c9cb; border-left-color: var(--green); }
+main:has(> .shell) .resume-panel strong { font-family: var(--form-font); font-weight: 700; color: #642033; }
+main:has(> .shell) .resume-panel p { color: #65535a; }
+main:has(> .shell) .application-card { background: #fff; border-color: #e4c9cb; }
+main:has(> .shell) h2, main:has(> .shell) h3 { font-family: var(--form-font); font-weight: 700; letter-spacing: -.025em; }
+main:has(> .shell) section { background: #fff; border-color: #e7ded8; box-shadow: 0 6px 25px #5030310b; }
+main:has(> .shell) h3 { color: #452d36; }
+main:has(> .shell) h3 i { font-family: var(--form-font); color: #785018; background: #f5ebd8; }
+main:has(> .shell) .field > span, main:has(> .shell) legend { color: #53464f; font-weight: 700; letter-spacing: .055em; }
+main:has(> .shell) input, main:has(> .shell) textarea, main:has(> .shell) select {
+  font-family: var(--form-font); font-size: 14px; color: var(--ink); background: #fcfaf8; border-color: #d9cfca;
+}
+main:has(> .shell) input::placeholder, main:has(> .shell) textarea::placeholder { color: #746b70; }
+main:has(> .shell) input:focus, main:has(> .shell) textarea:focus, main:has(> .shell) select:focus { background: #fff; border-color: #941d35; box-shadow: 0 0 0 3px #941d351a; }
+main:has(> .shell) button:focus-visible, main:has(> .shell) a:focus-visible, main:has(> .shell) .chips input:focus-visible + span { outline: 2px solid #941d35; outline-offset: 3px; }
+main:has(> .shell) .chips span { color: #53464f; border-color: #ded4d0; background: #fcfaf8; }
+main:has(> .shell) .chips label:hover span { border-color: #941d35; }
+main:has(> .shell) .chips .on span { background: var(--green); border-color: var(--green); color: #fff; }
+main:has(> .shell) .score { border-top-color: #efe7e2; }
+main:has(> .shell) .score b { color: #4b3e47; }
+main:has(> .shell) .notice { background: #faf0df; border-left-color: #ac7a2e; color: #5c441f; font-family: var(--form-font); }
+main:has(> .shell) .notice.green { background: #e9f3eb; border-color: #39764e; color: #28563c; }
+main:has(> .shell) .confirm { background: #352834; color: #fff; border-color: #352834; }
+main:has(> .shell) .confirm p { font-family: var(--form-font); color: #f2e7ef; }
+main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .shell) .confirm .field > span { color: #fff; }
+main:has(> .shell) .footer-actions .save { background: #f6e9e9; color: #7f1e32; border-color: #e4c5cb; }
+main:has(> .shell) .footer-actions .save:hover { background: #efd9de; }
+main:has(> .shell) .next:hover:not(:disabled), main:has(> .shell) .resume-controls button:hover:not(:disabled), main:has(> .shell) .application-card button:not(.new-application):hover { background: #76162b; }
+main:has(> .shell) .status { background: #f7ebe5; color: #5e2937; }
