@@ -407,3 +407,34 @@ main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .
 .workspace-home .workspace-form-link {display:inline-block;color:#781f36;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px;margin-top:22px}
 @media(max-width:1150px){.workspace-home .workspace-metrics {grid-template-columns:repeat(2,minmax(0,1fr))}.workspace-home .workspace-guidance-grid {grid-template-columns:1fr}}
 @media(max-width:600px){.workspace-home .workspace-hero {padding:28px 20px}.workspace-home .workspace-section {padding:24px 18px}.workspace-home .workspace-metrics {gap:8px}.workspace-home .workspace-metric {padding:12px 10px}.workspace-home .workspace-grade {grid-template-columns:minmax(86px,110px) minmax(0,1fr) 30px;gap:8px}.workspace-home .workspace-intro {font-size:14px}}
+
+
+/* Registration overview: accessible category navigation and latest-first profiles. */
+.workspace-home button.workspace-metric{font:inherit;text-align:left;align-items:stretch;color:#461126;cursor:pointer;position:relative;transition:background .16s,border-color .16s,box-shadow .16s}
+.workspace-home button.workspace-metric:first-child{color:#fff9ed}
+.workspace-home button.workspace-metric:hover:not(:disabled){border-color:#af8547;background:#f7ecd9;box-shadow:0 3px 12px #46112612}
+.workspace-home button.workspace-metric:first-child:hover:not(:disabled){background:#5c2037;border-color:#e3c181}
+.workspace-home button.workspace-metric:disabled{cursor:default;opacity:.72}
+.workspace-home button.workspace-metric:focus-visible,.workspace-category-nav button:focus-visible,.workspace-category-row:focus-visible,.workspace-category-return button:focus-visible,.profiles-category-back:focus-visible{outline:2px solid #b58a49;outline-offset:3px}
+.workspace-home .workspace-metric .workspace-metric-action{font-size:11px;color:#781f36;padding-top:5px;margin-top:auto;display:flex;justify-content:space-between;align-items:center}
+.workspace-home .workspace-metric:first-child .workspace-metric-action{color:#f1d6a2}
+.workspace-category .workspace-category-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;border:0}
+.workspace-category-nav button,.workspace-category-return button{background:#fff6e8;border:1px solid #d4b985;border-radius:5px;color:#781f36;font-size:12px;font-weight:700;padding:9px 12px;cursor:pointer}
+ .workspace-category-nav button{width:auto;min-width:0;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.workspace-category-nav button[aria-pressed="true"]{background:#461126;border-color:#461126;color:#fff9ed}
+.workspace-category-nav button:hover:not([aria-pressed="true"]),.workspace-category-return button:hover{background:#f6e8cd}
+.workspace-category-list{border:1px solid #e3d1b4;border-radius:6px;overflow:hidden}
+.workspace-category-row{width:100%;font:inherit;display:grid;grid-template-columns:36px minmax(0,1fr) minmax(125px,auto) 20px;gap:12px;align-items:center;text-align:left;color:#461126;background:#fffdfa;padding:15px 14px;border:0;border-bottom:1px solid #e3d1b4;cursor:pointer}
+.workspace-category-row:last-child{border-bottom:0}
+.workspace-category-row:hover{background:#fcf0da}
+.workspace-category-row:focus-visible{outline-offset:-3px}
+.workspace-category-person,.workspace-category-date{display:grid;gap:5px;min-width:0;overflow-wrap:anywhere}
+.workspace-category-person b{font-size:14px;line-height:1.4}
+.workspace-category-person small,.workspace-category-date small{font-size:11px;color:#76656a;line-height:1.4}
+.workspace-category-date>span{font-size:12px;font-variant-numeric:tabular-nums}
+.workspace-category-arrow{text-align:right;color:#ad8852;font-size:18px}
+.workspace-category-empty{padding:24px 16px;background:#fcf6ea;border:1px solid #e3d1b4;border-radius:6px;text-align:center;color:#76656a;font-size:13px}
+.workspace-category-return{max-width:1060px;margin:0 auto 12px}
+.profiles-category-back{border:1px solid #e3c18175;background:#ffffff0d;color:#f1d6a2;text-align:left;padding:8px 10px;margin:0 0 10px;font-size:11px;border-radius:4px;cursor:pointer}
+.profiles-category-back:hover{background:#ffffff18}
+@media(max-width:600px){.workspace-category-row{grid-template-columns:30px minmax(0,1fr) 16px;gap:8px;padding:12px 9px}.workspace-category-row>.mini-avatar{width:30px;height:30px}.workspace-category-date{grid-column:2;grid-row:2}.workspace-category-arrow{grid-column:3;grid-row:1 / span 2}.workspace-category-row .workspace-category-date{display:flex;gap:6px;flex-wrap:wrap}}
