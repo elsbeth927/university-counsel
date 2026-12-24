@@ -341,7 +341,7 @@ main:has(> .shell) .confirm h3, main:has(> .shell) .confirm legend, main:has(> .
 .mini-avatar {background:#f6e8cd;color:#781f36}
 .logout {border-color:#d3a45f;color:#fff9ed;border-radius:5px}
 .student-profile {border:1px solid #d4b985;border-radius:8px;overflow:hidden;background:#fffdfa;box-shadow:0 12px 45px #46112615}
-.profile-cover {background:linear-gradient(110deg,#461126f5,#5b2236d9),url("/academic-backgrounds.webp");background-size:100% 100%,200% 300%;background-position:center,0% 0%;border-bottom:2px solid #d3a45f}
+.profile-cover {background:linear-gradient(110deg,#461126f5,#5b2236d9),url("/redbridge-admin-campus.webp");background-size:100% 100%,cover;background-position:center,55% 43%;border-bottom:2px solid #d3a45f}
 .profile-cover .eyebrow,.profile-cover .profile-headline {color:#f1d6a2}
 .profile-cover h1 {color:#fff9ed;overflow-wrap:anywhere}
 .profile-chips span {border-color:#e3c18180}
